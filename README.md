@@ -14,15 +14,22 @@ Open `index.html` in a browser (or turn on GitHub Pages for this repo and open t
 | Move / jump / crouch | WASD / Space / C | stick / JUMP / CROUCH | left stick / X / real crouch |
 | Sprint · hold breath | Shift | | |
 | Fire mode · inspect · taunt | V · F · T | | left trigger (fire mode) |
+| Chat · callouts · voice | Enter · 4–8 · M | 💬 · 📢 · 🎙 | left stick click = ping |
 
 ## Multiplayer
-Multiplayer uses the Claude artifact "room" capability, so it works when the game is opened as a Claude artifact. Opened anywhere else (like GitHub Pages) it runs solo until standalone networking is added.
+- **Inside Claude:** uses the artifact "room" capability. Everyone with the artifact open joins.
+- **GitHub Pages / anywhere else:** peer-to-peer WebRTC through the free PeerJS broker. Pick a room code on the start menu and hit **Copy invite link**; friends who open the link join your room. The first player hosts; if the host leaves, someone else takes over.
+- **Voice chat (GitHub version):** press 🎙 or **M**. It's proximity voice: players sound like they're where their soldier is.
+- **Chat:** Enter (💬 on phones). **Callouts:** keys 4–8 (📢 on phones, left stick click in VR pings ENEMY HERE).
+- **VR players** show their real head and hand movement on their avatar.
 
 ## Roadmap
-- [ ] Real VR arm/head tracking on avatars (send hand + head poses, arm IK)
-- [ ] Text chat + quick callouts (callout wheel in VR)
-- [ ] Voice chat (needs hosting outside the Claude viewer, e.g. GitHub Pages + WebRTC)
-- [ ] Standalone multiplayer for GitHub Pages (WebRTC peer-to-peer)
+- [x] Real VR arm/head tracking on avatars
+- [x] Text chat + quick callouts + ping markers
+- [x] Voice chat (proximity, GitHub version)
+- [x] Standalone multiplayer for GitHub Pages
+- [ ] Callout wheel in VR
+- [ ] TURN relay for players behind strict networks
 
 ## Secrets
 There are some. 🤫
