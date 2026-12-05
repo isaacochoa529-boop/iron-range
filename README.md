@@ -16,6 +16,9 @@ Open `index.html` in a browser (or turn on GitHub Pages for this repo and open t
 | Fire mode · inspect · taunt | V · F · T | | left trigger (fire mode) |
 | Chat · callouts · voice | Enter · 4–8 · M | 💬 · 📢 · 🎙 | left stick click = ping |
 
+## Enemies
+Rigged enemy soldiers patrol downrange. Shoot near them and they take cover, crouch and fire back (their shots are near-misses: you hear the snap). Hits bleed realistically: entry wounds, blood spray and mist, splatter on walls and ground, blood pools, helmets that can deflect shots, and bodies that fall the way the shot pushes them.
+
 ## Multiplayer
 - **Inside Claude:** uses the artifact "room" capability. Everyone with the artifact open joins.
 - **GitHub Pages / anywhere else:** peer-to-peer WebRTC through the free PeerJS broker. Pick a room code on the start menu and hit **Copy invite link**; friends who open the link join your room. The first player hosts; if the host leaves, someone else takes over.
